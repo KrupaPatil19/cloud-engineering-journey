@@ -4,7 +4,7 @@ Documenting my journey towards becoming a Cloud Engineer | AWS, Linux, Networkin
 
 Welcome to my Cloud Engineering learning journey!
 
-I'm a Computer Engineering student with a minor in Cloud Computing, working towards becoming a Cloud Engineer.
+I'm a Electronics and Computer Engineering student with a minor in Cloud Computing and Honours in  AIML, working towards becoming a Cloud Engineer.
 
 This repository documents my learning process, hands-on experiments, technical notes, projects, mistakes, and progress as I explore cloud technologies.
 
