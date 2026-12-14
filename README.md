@@ -27,6 +27,14 @@ To develop strong foundations in Cloud Computing and gain practical experience w
 - [ ] CloudWatch and monitoring
 - [ ] Hands-on cloud projects
 - [ ] Cloud deployment and troubleshooting
+      ## 📂 Related Learning Repositories
+
+| Repository | Description |
+|---|---|
+| [Linux-basics](https://github.com/KrupaPatil19/Linux-basics) | Linux commands, fundamentals and practical exercises |
+| [Cloud Engineering Journey](https://github.com/KrupaPatil19/cloud-engineering-journey) | Overall cloud learning roadmap, progress and AWS projects |
+
+
 
 ## 🛠️ Technologies I'm Learning
 
