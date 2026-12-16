@@ -1,0 +1,37 @@
+# Linux in Cloud Engineering
+
+## Why Linux Matters
+
+Linux is widely used in cloud environments because it is stable, secure, flexible, and efficient. Many cloud servers, virtual machines, and application workloads run on Linux.
+
+## Where Linux Is Used in Cloud Computing
+
+1. **Cloud Servers:** Linux distributions such as Ubuntu, Amazon Linux, and Red Hat Enterprise Linux are used to run cloud-based applications.
+2. **Web Hosting:** Linux servers host websites, APIs, and backend services.
+3. **Remote Server Management:** Engineers use SSH to securely access and manage remote cloud instances.
+4. **Automation:** Shell scripts help automate repetitive server administration tasks.
+5. **Monitoring:** Linux commands and tools help monitor CPU, memory, disk usage, and running processes.
+
+## Linux and AWS
+
+In AWS, Linux is commonly used with:
+
+- Amazon EC2 — virtual cloud servers.
+- AWS CLI — command-line access to AWS services.
+- SSH — remote server access.
+- CloudWatch — monitoring and observability.
+
+## My Learning Goal
+
+I want to understand how Linux is used in real cloud infrastructure, not just memorize commands. My goal is to become comfortable managing and troubleshooting Linux-based cloud servers.
+
+## Practical Learning
+
+I will explore:
+- Linux server administration.
+- SSH and remote access.
+- File permissions and users.
+- Process and resource monitoring.
+- Basic shell scripting.
+
+*This document is part of my ongoing Cloud Engineering learning journey.*
