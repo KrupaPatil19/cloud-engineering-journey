@@ -1,0 +1,51 @@
+# Cloud Deployment and Service Models
+
+## 1. Cloud Deployment Models
+
+Cloud deployment models describe how cloud infrastructure is organised and made available.
+
+### Public Cloud
+Public cloud services are provided over the internet and used by multiple customers.
+
+Examples: AWS and Microsoft Azure.
+
+### Private Cloud
+Private cloud infrastructure is dedicated to a single organisation. It provides greater control over its environment.
+
+### Hybrid Cloud
+Hybrid cloud combines public and private cloud environments.
+
+Example: An organisation can store sensitive information in a private cloud while using public cloud services for other applications.
+
+## 2. Cloud Service Models
+
+Cloud service models describe the different levels of services provided by a cloud provider.
+
+### IaaS – Infrastructure as a Service
+Provides virtual computing resources such as servers, storage and networking.
+
+Example: Amazon EC2.
+
+### PaaS – Platform as a Service
+Provides a platform to develop, run and deploy applications without managing the underlying infrastructure.
+
+Example: Google App Engine.
+
+### SaaS – Software as a Service
+Provides ready-to-use software over the internet.
+
+Example: Gmail.
+
+## 3. Key Differences
+
+- IaaS provides infrastructure.
+- PaaS provides a platform for application development.
+- SaaS provides ready-to-use software.
+
+## Key Takeaway
+
+Cloud deployment models explain how cloud infrastructure is deployed, while cloud service models explain what services the cloud provider offers.
+
+Understanding these models is important for selecting the right cloud solution for different business requirements.
+
+*Part of my Cloud Engineering learning journey.*
