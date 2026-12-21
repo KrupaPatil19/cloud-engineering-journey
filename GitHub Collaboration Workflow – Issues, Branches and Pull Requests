@@ -1,0 +1,89 @@
+# GitHub Collaboration Workflow – Issues, Branches and Pull Requests
+
+## 1. Introduction
+
+GitHub provides collaboration features that allow developers to work on projects, manage tasks, review changes, and combine code safely.
+
+In this practical exercise, I explored the GitHub collaboration workflow using Issues, Branches, Pull Requests, Compare Changes, and Merge.
+
+## 2. Steps Performed
+
+### Step 1: Created an Issue
+
+Created a new GitHub Issue to define and track the task.
+
+**Purpose:**
+- Track project tasks.
+- Describe required changes.
+- Keep development work organised.
+
+### Step 2: Created a New Branch
+
+Created a separate branch from the main branch to work on the task independently.
+
+**Purpose:**
+- Avoid directly modifying the main branch.
+- Keep changes organised.
+- Allow independent development.
+
+### Step 3: Created a Pull Request
+
+After making changes in the new branch, created a Pull Request (PR).
+
+A Pull Request proposes changes from one branch to another.
+
+**Purpose:**
+- Submit changes for review.
+- Discuss proposed modifications.
+- Prepare changes for merging.
+
+### Step 4: Compared Branches
+
+Used GitHub's Compare feature to compare the two branches and understand the differences.
+
+**Purpose:**
+- Identify modified files.
+- Review added or removed content.
+- Check changes before merging.
+
+### Step 5: Merged the Branches
+
+Merged the Pull Request to combine the changes from the working branch into the target branch.
+
+**Purpose:**
+- Integrate completed work.
+- Update the main branch.
+- Complete the collaboration workflow.
+
+## 3. GitHub Concepts Learned
+
+| Feature | Purpose |
+|---|---|
+| Issue | Track tasks and problems |
+| Branch | Work independently |
+| Pull Request | Propose changes |
+| Compare | Review branch differences |
+| Merge | Combine changes |
+
+## 4. Real-World Application
+
+In a software development team, multiple developers may work on different features simultaneously.
+
+Each developer can create a separate branch, make changes, and submit a Pull Request. Other team members can review the changes before they are merged into the main branch.
+
+This helps maintain code quality and makes collaboration easier.
+
+## 5. Key Takeaways
+
+- Learned how to create and manage GitHub Issues.
+- Practised working with separate branches.
+- Understood the Pull Request process.
+- Learned how to compare changes between branches.
+- Practised merging branches.
+- Understood the basic GitHub collaboration workflow.
+
+## 6. Conclusion
+
+This practical exercise helped me understand how developers collaborate using GitHub. I successfully practised the complete workflow, from creating an Issue and a new branch to creating a Pull Request, comparing changes, and merging branches.
+
+These skills are useful for managing personal projects as well as contributing to team-based software development.
