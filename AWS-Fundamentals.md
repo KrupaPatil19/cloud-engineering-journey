@@ -59,9 +59,3 @@ After studying AWS Fundamentals, I understood:
 - The difference between Regions, Availability Zones and Edge Locations.
 - How multiple AWS services work together in a real-world application.
 
-## 7. Next Learning Goals
-
-- Understand AWS IAM.
-- Learn EC2 fundamentals.
-- Explore Linux server administration.
-- Practise SSH connectivity and remote server management.
