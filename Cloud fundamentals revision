@@ -1,0 +1,55 @@
+# Cloud Engineering – Assessment 03
+
+## Session Overview
+Completed a Level 2.5 cloud engineering assessment consisting of 10 scenario-based questions designed to test conceptual understanding and practical decision-making.
+
+**Topics Covered:**
+- Scalability
+- Elasticity
+- Fault Tolerance
+- Capital Expenditure (CapEx) vs Operational Expenditure (OpEx)
+- AWS Shared Responsibility Model
+- Cloud Deployment Models
+
+## Assessment Results
+
+**Score: 7/10 (70%)**
+
+Successfully answered 7 out of 10 questions.
+
+### Concepts I Understood
+- Scalability and its role in handling growing workloads.
+- Fault tolerance through database replication and automated failover.
+- AWS customer responsibilities for storage access configurations.
+- Physical infrastructure security versus customer-managed data access.
+- Community cloud and hybrid cloud deployment models.
+- Cross-region disaster recovery strategies.
+
+### Areas That Need Improvement
+
+**1. Elasticity vs Vertical Scaling**
+- Vertical scaling involves increasing or decreasing the resources of an existing server.
+- Elasticity involves automatically adjusting resources according to workload demand.
+
+**2. CapEx vs OpEx**
+- CapEx refers to upfront investments in infrastructure and physical equipment.
+- OpEx refers to recurring operational expenses such as electricity, maintenance, and usage-based cloud services.
+
+**3. Private Cloud vs Hybrid Cloud**
+- Private cloud provides a dedicated cloud environment for one organization.
+- Hybrid cloud combines private and public cloud environments.
+
+## Key Learning Outcome
+
+This assessment helped me understand how cloud engineering concepts apply to real-world business and infrastructure scenarios.
+
+It also highlighted the importance of distinguishing between closely related concepts rather than relying only on definitions.
+
+## Next Learning Goals
+- Revise elasticity and scaling approaches.
+- Understand cloud financial models.
+- Strengthen understanding of deployment architectures.
+- Practise intermediate AWS scenario-based interview questions.
+- Improve technical explanation and decision-making skills.
+
+**Learning Status:** Assessment completed | Revision required
