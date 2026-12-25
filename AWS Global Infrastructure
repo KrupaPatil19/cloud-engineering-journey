@@ -218,4 +218,78 @@ These strategies differ in recovery time, complexity, and cost.
 | Fault Tolerance | Continues operating despite certain failures |
 | Disaster Recovery | Restores services after a major disruption |
 
-Although these concepts are related, they solve different infrastructure reliability problem.
+Although these concepts are related, they solve different infrastructure reliability problems.
+
+---
+
+## 10. Real-World Scenario
+
+Consider an e-commerce company serving customers across India and Europe.
+
+The company wants its application to be reliable and accessible.
+
+A possible infrastructure strategy includes:
+
+1. Deploying its primary infrastructure in an appropriate AWS Region.
+2. Distributing application instances across multiple Availability Zones.
+3. Using load balancing to distribute incoming requests.
+4. Using Amazon CloudFront to deliver cached static content closer to customers.
+5. Maintaining backups and a disaster recovery strategy for major disruptions.
+
+This architecture helps improve availability, performance, and reliability.
+
+---
+
+## Key Takeaways
+
+- AWS Global Infrastructure provides the physical foundation for AWS cloud services.
+- Regions are separate geographical areas.
+- Availability Zones provide infrastructure isolation within Regions.
+- Data Centres contain the physical computing infrastructure.
+- Edge Locations help deliver cached content closer to users.
+- High Availability reduces downtime.
+- Fault Tolerance allows systems to continue operating despite certain failures.
+- Disaster Recovery focuses on restoring services after major disruptions.
+- Distributing workloads across multiple Availability Zones is an important cloud architecture practice.
+
+---
+
+## Interview Questions
+
+1. What is AWS Global Infrastructure?
+2. What is an AWS Region?
+3. What is the difference between a Region and an Availability Zone?
+4. What is an Edge Location?
+5. How does Amazon CloudFront use Edge Locations?
+6. Why do organizations deploy workloads across multiple Availability Zones?
+7. What is High Availability?
+8. What is Fault Tolerance?
+9. What is Disaster Recovery?
+10. What is the difference between High Availability and Disaster Recovery?
+
+---
+
+## Learning Progress
+
+**Completed Topic:** AWS Global Infrastructure
+
+**Topics Covered:**
+- AWS Regions
+- Availability Zones
+- Data Centres
+- Edge Locations
+- High Availability
+- Fault Tolerance
+- Disaster Recovery
+
+**Next Learning Topics:**
+- Amazon EC2 Fundamentals
+- EC2 Instances and AMIs
+- EC2 Instance Types
+- Elastic Block Store (EBS)
+- EC2 Security Groups
+- AWS IAM Fundamentals
+
+**Learning Objective:**
+
+Build a strong understanding of AWS infrastructure and learn how cloud engineers design reliable, highly available, and geographically distributed applications.
