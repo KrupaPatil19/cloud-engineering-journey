@@ -1,44 +1,229 @@
 # AWS Global Infrastructure
 
-## Introduction
+## Overview
 
-AWS has a global infrastructure that allows businesses to host applications and deliver services to users around the world.
+AWS Global Infrastructure is the worldwide network of physical infrastructure operated by Amazon Web Services (AWS) that powers its cloud computing services.
+
+It allows organizations to deploy applications and services across different geographical locations while improving availability, reliability, performance, and fault tolerance.
+
+AWS Global Infrastructure consists of several important components:
+
+- AWS Regions
+- Availability Zones (AZs)
+- Data Centres
+- Edge Locations
+
+Understanding these components is essential for designing reliable and scalable cloud architectures.
+
+---
 
 ## 1. AWS Regions
 
-A Region is a geographical area where AWS has its cloud infrastructure.
+An AWS Region is a separate geographical area where AWS operates its cloud infrastructure.
 
-Examples:
-- Mumbai – ap-south-1
-- Singapore – ap-southeast-1
-- US East (N. Virginia) – us-east-1
+Each Region is designed to be independent from other Regions, providing organizations with geographical flexibility when deploying their applications.
 
-Regions help businesses choose where their applications and data are hosted.
+### Examples of AWS Regions
 
-## 2. Availability Zones
+| Region | Region Code |
+|---|---|
+| Mumbai | ap-south-1 |
+| Hyderabad | ap-south-2 |
+| Singapore | ap-southeast-1 |
+| Frankfurt | eu-central-1 |
+| Northern Virginia | us-east-1 |
 
-Availability Zones are isolated locations within an AWS Region. Each Availability Zone consists of one or more data centres.
+### Why are AWS Regions important?
 
-They help improve application availability and reliability.
+Organizations select AWS Regions based on several factors:
 
-Example: Running application servers across multiple Availability Zones helps reduce the impact of a failure in one zone.
+1. **Latency:** Deploying infrastructure closer to customers can reduce network latency.
+2. **Data Residency:** Organizations may need to store data within specific geographical boundaries.
+3. **Compliance:** Different countries have different regulatory requirements.
+4. **Service Availability:** Not every AWS service or feature is available in every Region.
+5. **Pricing:** AWS service prices can vary between Regions.
+6. **Disaster Recovery:** Organizations can use multiple Regions to improve disaster recovery capabilities.
 
-## 3. Edge Locations
+### Example
 
-Edge Locations are used by AWS services such as CloudFront to deliver cached content closer to users.
+An Indian company developing an online shopping application may choose the Mumbai Region because its primary customers are located in India.
 
-They help reduce latency and improve content delivery speed.
+This can help reduce latency and simplify certain data residency requirements.
 
-## Key Differences
+---
 
-- Region: A geographical area containing AWS infrastructure.
-- Availability Zone: An isolated location within a Region.
-- Edge Location: A location used to deliver content closer to users.
+## 2. Availability Zones (AZs)
 
-## Key Takeaway
+An Availability Zone is an isolated location within an AWS Region consisting of one or more data centres.
 
-AWS Regions, Availability Zones and Edge Locations form an important part of AWS global infrastructure.
+Availability Zones are designed with independent infrastructure, including power, networking, and connectivity, to reduce the impact of failures.
 
-Understanding them helps cloud engineers design applications that are reliable and accessible to users around the world.
+A single AWS Region contains multiple Availability Zones.
 
-*Part of my Cloud Engineering learning journey.*
+### Why are Availability Zones important?
+
+Availability Zones help organizations achieve:
+
+- High Availability
+- Fault Isolation
+- Improved Reliability
+- Business Continuity
+
+### Example
+
+Imagine an application hosted on an EC2 instance in one Availability Zone.
+
+If that Availability Zone experiences an outage, the application may become unavailable.
+
+To reduce this risk, an organization can deploy multiple EC2 instances across different Availability Zones.
+
+If one Availability Zone experiences a failure, traffic can be directed to healthy instances in another Availability Zone, provided the application and networking architecture support failover.
+
+This is an example of designing for High Availability.
+
+---
+
+## 3. Data Centres
+
+Data centres are physical facilities containing the infrastructure required to operate cloud computing services.
+
+They contain:
+
+- Physical servers
+- Networking equipment
+- Storage systems
+- Power infrastructure
+- Cooling systems
+- Physical security systems
+
+AWS manages the physical infrastructure and facilities.
+
+Customers use AWS services without needing to purchase or maintain the underlying physical hardware.
+
+Data centres form the physical foundation of AWS Global Infrastructure.
+
+---
+
+## 4. Edge Locations
+
+Edge Locations are infrastructure locations used by AWS services to deliver content closer to end users.
+
+They are particularly important for Amazon CloudFront, AWS's Content Delivery Network (CDN).
+
+### What is a CDN?
+
+A Content Delivery Network is a distributed network of servers that delivers cached content from locations closer to users.
+
+### How do Edge Locations work?
+
+Consider an application hosted in the Mumbai Region.
+
+A customer accesses the application from London.
+
+Without caching, requests for content may repeatedly travel to the origin infrastructure in Mumbai.
+
+With Amazon CloudFront, frequently requested content can be cached at an appropriate nearby Edge Location.
+
+The customer can then receive cached content from a closer location.
+
+### Benefits
+
+- Reduced content delivery latency
+- Faster loading of cached content
+- Improved user experience
+- Reduced repeated requests to the origin server
+- Global content distribution
+
+---
+
+## 5. Difference Between Region, Availability Zone and Edge Location
+
+| Component | Meaning | Main Purpose |
+|---|---|---|
+| Region | Geographical area containing AWS infrastructure | Geographical deployment |
+| Availability Zone | Isolated location within a Region | High availability and fault isolation |
+| Data Centre | Physical facility containing computing infrastructure | Physical infrastructure |
+| Edge Location | Location used to deliver content closer to users | Low-latency content delivery |
+
+### Easy Way to Remember
+
+- Region = Where your AWS infrastructure is geographically deployed.
+- Availability Zone = Where you distribute workloads for fault isolation.
+- Data Centre = Where physical computing infrastructure operates.
+- Edge Location = Where cached content can be delivered closer to users.
+
+---
+
+## 6. High Availability
+
+High Availability refers to designing systems to remain accessible and operational with minimal downtime.
+
+AWS supports High Availability architectures through services and infrastructure distributed across multiple Availability Zones.
+
+### Example
+
+A company deploys:
+
+- EC2 Instance 1 in Availability Zone A.
+- EC2 Instance 2 in Availability Zone B.
+- An Application Load Balancer to distribute incoming traffic.
+
+If one instance or Availability Zone becomes unavailable, the load balancer can route traffic to healthy instances.
+
+This reduces the risk of application downtime.
+
+### Benefits
+
+- Reduced downtime
+- Improved application reliability
+- Better service continuity
+- Reduced dependence on a single infrastructure location
+
+---
+
+## 7. Fault Tolerance
+
+Fault Tolerance is the ability of a system to continue operating even when certain components fail.
+
+For example, an application distributed across multiple Availability Zones can continue serving users when one component or location fails, if the architecture has been designed to tolerate that failure.
+
+Fault tolerance focuses on maintaining functionality despite failures.
+
+---
+
+## 8. Disaster Recovery (DR)
+
+Disaster Recovery refers to the strategies and processes used to restore applications, systems, and data after a major disruption.
+
+A company may maintain backup infrastructure or recovery resources in another AWS Region.
+
+If its primary Region experiences a major outage, it can recover its application using the disaster recovery environment.
+
+### Common Disaster Recovery Strategies
+
+1. Backup and Restore
+2. Pilot Light
+3. Warm Standby
+4. Multi-Site Active/Active
+
+These strategies differ in recovery time, complexity, and cost.
+
+---
+
+## 9. High Availability vs Fault Tolerance vs Disaster Recovery
+
+| Concept | Meaning |
+|---|---|
+| High Availability | Minimizes downtime and keeps services accessible |
+| Fault Tolerance | Continues operating despite certain failures |
+| Disaster Recovery | Restores services after a major disruption |
+
+Although these concepts are related, they solve different infrastructure reliability problems.
+
+---
+
+## 10. Real-World Scenario
+
+Consider an e-commerce company serving customers across India and Europe.
+
+The company wants its
