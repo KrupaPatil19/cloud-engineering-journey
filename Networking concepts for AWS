@@ -1,0 +1,114 @@
+# Computer Networking – 
+**Date:** 26 December 2026  
+**Topic:** LAN, MAN, WAN and OSI Model
+
+## 1. Computer Networking (CN)
+
+Computer Networking refers to connecting two or more computing devices to communicate, exchange data and share resources.
+
+Networking is an essential part of cloud computing because cloud servers, applications and users communicate through networks.
+
+## 2. Types of Computer Networks
+
+### LAN – Local Area Network
+- Connects devices within a small geographical area.
+- Commonly used in homes, offices and educational institutions.
+- Example: Computers connected in a college laboratory.
+
+### MAN – Metropolitan Area Network
+- Connects multiple LANs across a city or metropolitan area.
+- Covers a larger area than LAN but smaller than WAN.
+- Example: Connecting multiple bank branches across Mumbai.
+
+### WAN – Wide Area Network
+- Connects networks across large geographical distances.
+- Can span countries and continents.
+- Example: The Internet.
+
+### Comparison
+
+| Feature | LAN | MAN | WAN |
+|---|---|---|---|
+| Full Form | Local Area Network | Metropolitan Area Network | Wide Area Network |
+| Coverage | Small area | City | Large geographical area |
+| Example | Home/Office | City network | Internet |
+
+## 3. OSI Model
+
+OSI stands for **Open Systems Interconnection**.
+
+It is a conceptual framework consisting of seven layers that explains how data is transmitted and received between devices over a network.
+
+### Seven Layers of the OSI Model
+
+| Layer | Name | Function |
+|---|---|---|
+| 7 | Application | Provides network services to applications |
+| 6 | Presentation | Data formatting, encryption and compression |
+| 5 | Session | Establishes and manages communication sessions |
+| 4 | Transport | End-to-end data delivery and reliability |
+| 3 | Network | Logical addressing and routing |
+| 2 | Data Link | Frame transmission and MAC addressing |
+| 1 | Physical | Transmission of raw bits |
+
+### Layer-wise Understanding
+
+**Layer 7 – Application**
+- Interface between applications and network services.
+- Examples: HTTP, HTTPS and DNS.
+
+**Layer 6 – Presentation**
+- Handles data formatting and translation.
+- Responsible for encryption and compression.
+
+**Layer 5 – Session**
+- Establishes, maintains and terminates communication sessions.
+
+**Layer 4 – Transport**
+- Provides end-to-end communication.
+- Handles segmentation and reliability.
+- Protocols: TCP and UDP.
+- Uses port numbers.
+
+**Layer 3 – Network**
+- Handles logical addressing and routing.
+- Uses IP addresses.
+- Routers operate primarily at this layer.
+
+**Layer 2 – Data Link**
+- Handles communication within a local network.
+- Uses MAC addresses.
+- Transfers data in frames.
+- Switches primarily operate at this layer.
+
+**Layer 1 – Physical**
+- Transmits raw bits through physical media.
+- Includes network cables, connectors and wireless signals.
+
+### OSI Layer Mnemonic
+
+**All People Seem To Need Data Processing**
+
+Application → Presentation → Session → Transport → Network → Data Link → Physical.
+
+## 4. Relevance to Cloud Computing
+
+Understanding networking and the OSI model helps in:
+- Understanding communication between cloud servers and clients.
+- Configuring IP addresses and network ports.
+- Understanding AWS VPC and subnet architecture.
+- Troubleshooting network connectivity.
+- Understanding routing and load balancing.
+
+## 5. Key Takeaways
+
+- Computer networking enables communication between connected devices.
+- LAN, MAN and WAN are classified according to geographical coverage.
+- The OSI model contains seven layers.
+- TCP and UDP operate at the Transport layer.
+- IP addressing and routing are handled by the Network layer.
+- MAC addressing is associated with the Data Link layer.
+- Networking fundamentals are essential for cloud infrastructure.
+
+**Session Status:** Completed  
+**Assessment:** 5/5 – Networking Fundamentals Quiz
