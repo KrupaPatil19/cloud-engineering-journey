@@ -226,4 +226,184 @@ During network communication, data is represented differently at different layer
 | Data Link | Frame |
 | Physical | Bits |
 
-This process is called **encapsulation** when data moves from higher layers to lower layers before transmission
+This process is called **encapsulation** when data moves from higher layers to lower layers before transmission.
+
+At the receiving device, the reverse process is called **decapsulation**.
+
+---
+
+## 5. Important Networking Concepts
+
+### 5.1 IP Address
+
+An IP (Internet Protocol) address is a logical address assigned to a device or network interface to identify it within an IP network.
+
+It helps devices communicate with each other across networks.
+
+Two major versions are:
+
+- **IPv4:** Uses a 32-bit address.
+- **IPv6:** Uses a 128-bit address.
+
+Example of IPv4: `192.168.1.10`
+
+### 5.2 MAC Address
+
+A MAC (Media Access Control) address is a link-layer address associated with a network interface.
+
+It is used for communication within a local network.
+
+Example: `00:1A:2B:3C:4D:5E`
+
+### 5.3 Port Numbers
+
+Port numbers identify specific application processes or services on a device.
+
+Some common examples:
+
+| Port | Protocol / Service |
+|---|---|
+| 22 | SSH |
+| 53 | DNS |
+| 80 | HTTP |
+| 443 | HTTPS |
+| 3306 | MySQL |
+
+### 5.4 DNS – Domain Name System
+
+DNS translates human-readable domain names into IP addresses.
+
+For example, when a user enters a website address in a browser, DNS helps find the corresponding IP address.
+
+It works like a directory that helps devices locate services on a network.
+
+### 5.5 Router
+
+A router connects different networks and forwards packets based on their destination IP addresses.
+
+It primarily operates at Layer 3 of the OSI model.
+
+### 5.6 Switch
+
+A network switch connects multiple devices within a local network.
+
+It primarily forwards Ethernet frames using MAC address information and operates at Layer 2.
+
+---
+
+## 6. TCP vs UDP
+
+TCP and UDP are two important Transport Layer protocols.
+
+| Feature | TCP | UDP |
+|---|---|---|
+| Full Form | Transmission Control Protocol | User Datagram Protocol |
+| Connection | Connection-oriented | Connectionless |
+| Reliability | Reliable delivery | No delivery guarantee |
+| Ordering | Maintains data order | No ordering guarantee |
+| Overhead | Higher | Lower |
+| Common Uses | Web communication, file transfers | Streaming, gaming, real-time communication |
+
+**Key Understanding:**
+
+TCP is useful when reliable and ordered delivery is important, whereas UDP is useful when lower overhead and timely delivery are priorities.
+
+---
+
+## 7. Relevance of Computer Networking in Cloud Computing
+
+Networking is essential for building, accessing, managing, and securing cloud infrastructure.
+
+### 7.1 AWS VPC
+
+Amazon Virtual Private Cloud (VPC) allows users to create a logically isolated virtual network within AWS.
+
+It provides control over network configuration, IP address ranges, subnets, routing, and network connectivity.
+
+### 7.2 Subnets
+
+A subnet is a smaller logical division of an IP network.
+
+In AWS, subnets are created within a VPC and can be associated with different routing and security configurations.
+
+### 7.3 Security Groups
+
+Security Groups act as virtual firewalls for AWS resources such as EC2 instances.
+
+They control inbound and outbound network traffic through rules based on protocols, ports, and IP addresses.
+
+### 7.4 Routing
+
+Routing determines how network traffic travels from one network or device to another.
+
+In AWS, route tables define where network traffic should be directed.
+
+### 7.5 Load Balancing
+
+Load balancing distributes incoming application traffic across multiple targets to improve availability and scalability.
+
+It helps prevent individual servers from becoming overloaded.
+
+---
+
+## 8. Practical Cloud Engineering Applications
+
+Understanding networking helps with:
+
+- Configuring AWS VPCs and subnets.
+- Understanding public and private IP addresses.
+- Managing EC2 network connectivity.
+- Configuring security groups and network access.
+- Understanding SSH connections to Linux servers.
+- Troubleshooting connectivity problems.
+- Understanding DNS and domain resolution.
+- Working with load balancers and routing.
+
+---
+
+## 9. Key Takeaways
+
+1. Computer networking enables communication and resource sharing between connected devices.
+2. LAN, MAN, and WAN are classified according to geographical coverage.
+3. The OSI model consists of seven layers.
+4. TCP and UDP operate at the Transport Layer.
+5. IP addressing and routing are associated with the Network Layer.
+6. MAC addressing and frame transmission are associated with the Data Link Layer.
+7. DNS translates domain names into IP addresses.
+8. Routers connect networks, while switches primarily connect devices within local networks.
+9. Networking is a fundamental requirement for understanding cloud infrastructure.
+
+---
+
+## 10. Learning Progress
+
+**Domain:** Cloud Engineering  
+**Subject:** Computer Networking  
+**Topics Covered:**
+- Computer Networking Fundamentals
+- LAN, MAN and WAN
+- OSI Model
+- Seven OSI Layers
+- Encapsulation and Decapsulation
+- IP and MAC Addressing
+- Port Numbers
+- DNS
+- TCP and UDP
+- Routers and Switches
+- Networking Applications in AWS
+
+**Status:** Fundamentals Completed
+
+**Next Learning Topics:**
+- IPv4 Addressing in Detail
+- Public vs Private IP Addresses
+- Subnetting and CIDR
+- TCP/IP Model
+- DNS Resolution
+- DHCP
+- Network Ports and Protocols
+- AWS VPC and Subnet Architecture
+
+---
+
+*This documentation is part of my ongoing Cloud Engineering Learning Journey, focused on developing practical knowledge of Linux, networking, AWS, and cloud infrastructure.*
