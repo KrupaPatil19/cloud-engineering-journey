@@ -106,5 +106,4 @@ Understanding networking and the OSI model helps in:
 - TCP and UDP operate at the Transport layer.
 - IP addressing and routing are handled by the Network layer.
 - MAC addressing is associated with the Data Link layer.
-- Networking fundamentals are essential for cloud infrastructure.
 
