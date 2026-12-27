@@ -1,0 +1,515 @@
+# Computer Networking & Linux System Administration
+
+Today's learning session focused on understanding networking fundamentals and essential Linux commands used in cloud infrastructure and server administration.
+
+# Part 1: Computer Networking
+
+## 1. TCP (Transmission Control Protocol)
+
+TCP stands for Transmission Control Protocol. It is a connection-oriented protocol that operates at the Transport Layer of the TCP/IP model.
+
+TCP provides reliable communication between devices by ensuring that data is delivered correctly and in the proper order.
+
+### Key Features of TCP
+
+- **Reliable Delivery:** Ensures data is delivered successfully, using acknowledgements and retransmissions.
+- **Error Detection:** Detects corrupted data during transmission.
+- **Sequencing:** Maintains the correct order of data segments.
+- **Flow Control:** Prevents the sender from overwhelming the receiver.
+- **Connection Management:** Establishes and terminates communication connections.
+
+### TCP Three-Way Handshake
+
+Before transmitting data, TCP establishes a connection using a process called the Three-Way Handshake.
+
+The process consists of three steps:
+
+1. **SYN (Synchronize):** The client sends a request to establish a connection.
+2. **SYN-ACK (Synchronize-Acknowledge):** The server acknowledges the request and responds.
+3. **ACK (Acknowledge):** The client acknowledges the server's response.
+
+After these three steps, the TCP connection is established and data transmission can begin.
+
+### TCP vs UDP
+
+| TCP | UDP |
+|---|---|
+| Connection-oriented | Connectionless |
+| Reliable data delivery | No delivery guarantee |
+| Maintains data order | No ordering guarantee |
+| Uses acknowledgements | Does not use acknowledgements by default |
+| Higher protocol overhead | Lower protocol overhead |
+| Used by SSH and HTTPS | Used by DNS and real-time applications |
+
+### Importance in Cloud Computing
+
+TCP is important in cloud environments because:
+
+- Cloud applications communicate with servers using network protocols.
+- SSH connections to Linux-based EC2 instances use TCP.
+- HTTPS communication commonly uses TCP.
+- Reliable communication is essential for server-client applications.
+
+---
+
+## 2. TCP/IP Model
+
+The TCP/IP model is a networking framework that explains how data is transmitted between devices over a network.
+
+It consists of four layers.
+
+| Layer | Function | Examples |
+|---|---|---|
+| Application | Provides network services to applications | HTTP, HTTPS, DNS |
+| Transport | Handles end-to-end communication | TCP, UDP |
+| Internet | Handles logical addressing and routing | IP, ICMP |
+| Network Access | Handles communication over the local network | Ethernet, Wi-Fi |
+
+### Explanation of the Four Layers
+
+**1. Application Layer**
+
+Provides communication services to applications.
+
+Examples:
+- HTTP
+- HTTPS
+- DNS
+- SSH
+
+**2. Transport Layer**
+
+Responsible for communication between devices and applications.
+
+It uses TCP and UDP.
+
+**3. Internet Layer**
+
+Handles IP addressing and routing packets between networks.
+
+**4. Network Access Layer**
+
+Handles the transmission of data over the physical or local network.
+
+### Importance in Cloud Computing
+
+The TCP/IP model helps understand:
+
+- Communication between cloud servers.
+- Network connectivity in AWS.
+- IP addressing and routing.
+- Troubleshooting network communication problems.
+- How applications communicate with cloud infrastructure.
+
+---
+
+## 3. Public IP vs Private IP
+
+An IP (Internet Protocol) address is a logical address assigned to a device or network interface for communication over a network.
+
+There are two major types of IPv4 addresses used in networking: Public IP and Private IP.
+
+### Public IP Address
+
+A public IP address is globally routable and can be used to communicate over the internet.
+
+Characteristics:
+- Globally unique within the public address space.
+- Used for communication over the internet.
+- Assigned through internet service providers or cloud providers.
+- Can be used to access publicly exposed cloud resources.
+
+### Private IP Address
+
+A private IP address is used for communication within private networks.
+
+Characteristics:
+- Used inside home, office and organizational networks.
+- Not directly routable over the public internet.
+- Allows devices within the same private network to communicate.
+- Commonly used in cloud Virtual Private Clouds (VPCs).
+
+### Reserved Private IPv4 Address Ranges
+
+| Class | Private IP Range |
+|---|---|
+| Class A | 10.0.0.0 – 10.255.255.255 |
+| Class B | 172.16.0.0 – 172.31.255.255 |
+| Class C | 192.168.0.0 – 192.168.255.255 |
+
+### Example
+
+Consider a home Wi-Fi network:
+
+- Laptop: 192.168.1.10
+- Mobile: 192.168.1.11
+- Smart TV: 192.168.1.12
+
+These are private IP addresses used for communication within the home network.
+
+A router commonly uses Network Address Translation (NAT) to allow multiple private-network devices to share a public IP address for internet access.
+
+### Public and Private IP in AWS
+
+An EC2 instance can have:
+
+- **Private IP:** Used for communication within the AWS Virtual Private Cloud (VPC).
+- **Public IP:** Used for internet communication when the instance and network are configured to allow it.
+
+Example:
+
+- Private IP: 10.0.1.25
+- Public IP: 54.123.45.67 (illustrative)
+
+Private IP addresses are particularly important for communication between cloud resources without exposing every resource directly to the internet.
+
+---
+
+# Part 2: Linux System Administration
+
+## 4. grep Command
+
+The `grep` command stands for Global Regular Expression Print.
+
+It is used to search for specific words, patterns or text inside files and display matching lines.
+
+### Syntax
+
+```bash
+grep "pattern" filename
+```
+
+### Examples
+
+**Search for a specific word:**
+
+```bash
+grep "error" server.log
+```
+
+Displays lines containing the word "error".
+
+**Case-insensitive search:**
+
+```bash
+grep -i "error" server.log
+```
+
+Searches for error regardless of uppercase or lowercase letters.
+
+**Display matching line numbers:**
+
+```bash
+grep -n "error" server.log
+```
+
+Displays matching lines along with their line numbers.
+
+**Search recursively inside directories:**
+
+```bash
+grep -r "error" /var/log/
+```
+
+Searches for matching text inside files within a directory and its subdirectories.
+
+**Display lines that do not match:**
+
+```bash
+grep -v "error" server.log
+```
+
+Displays lines that do not contain the specified pattern.
+
+### Practical Application in Cloud Computing
+
+The `grep` command is useful for:
+
+- Searching server logs.
+- Identifying application errors.
+- Troubleshooting failed services.
+- Searching configuration files.
+- Analysing system activity.
+
+---
+
+## 5. find Command
+
+The `find` command is used to locate files and directories based on specified conditions.
+
+Unlike `grep`, which searches inside files, `find` searches for files and directories themselves.
+
+### Syntax
+
+```bash
+find [location] [options] [search criteria]
+```
+
+### Examples
+
+**Find a file by name:**
+
+```bash
+find /home -name "config.txt"
+```
+
+Searches for a file named config.txt inside the /home directory and its subdirectories.
+
+**Find files with a particular extension:**
+
+```bash
+find /home -name "*.log"
+```
+
+Finds files ending with the .log extension.
+
+**Find only directories:**
+
+```bash
+find /home -type d
+```
+
+**Find only files:**
+
+```bash
+find /home -type f
+```
+
+**Find files modified within the last 24 hours:**
+
+```bash
+find /home -mtime -1
+```
+
+### Practical Application in Cloud Computing
+
+The `find` command is useful for:
+
+- Locating application configuration files.
+- Finding server log files.
+- Searching directories.
+- Identifying old files.
+- Managing files on Linux cloud servers.
+
+---
+
+## 6. chmod Command
+
+The `chmod` command stands for Change Mode.
+
+It is used to modify the permissions of files and directories in Linux.
+
+Linux uses three basic permissions:
+
+| Symbol | Permission | Description |
+|---|---|---|
+| r | Read | Allows reading file contents |
+| w | Write | Allows modifying file contents |
+| x | Execute | Allows executing a file |
+
+### User Categories
+
+| Symbol | Category |
+|---|---|
+| u | User / Owner |
+| g | Group |
+| o | Others |
+| a | All users |
+
+### Numerical Permission System
+
+Linux assigns numerical values to permissions:
+
+| Permission | Value |
+|---|---|
+| Read (r) | 4 |
+| Write (w) | 2 |
+| Execute (x) | 1 |
+
+The values are added together to create permission combinations.
+
+| Number | Calculation | Permission |
+|---|---|---|
+| 7 | 4 + 2 + 1 | rwx |
+| 6 | 4 + 2 | rw- |
+| 5 | 4 + 1 | r-x |
+| 4 | 4 | r-- |
+| 3 | 2 + 1 | -wx |
+| 2 | 2 | -w- |
+| 1 | 1 | --x |
+| 0 | 0 | --- |
+
+### Understanding chmod 755
+
+```bash
+chmod 755 script.sh
+```
+
+This command assigns the following permissions:
+
+- Owner: 7 (Read, Write, Execute)
+- Group: 5 (Read, Execute)
+- Others: 5 (Read, Execute)
+
+### Additional Examples
+
+**Give the owner execute permission:**
+
+```bash
+chmod u+x script.sh
+```
+
+**Remove write permission from others:**
+
+```bash
+chmod o-w file.txt
+```
+
+**Give everyone read permission:**
+
+```bash
+chmod a+r file.txt
+```
+
+**Make a script executable for all applicable users:**
+
+```bash
+chmod +x deploy.sh
+```
+
+### Practical Application in Cloud Computing
+
+The `chmod` command is useful for:
+
+- Managing permissions on AWS EC2 instances.
+- Making deployment scripts executable.
+- Protecting sensitive configuration files.
+- Controlling access to application directories.
+- Improving Linux server security.
+
+---
+
+## 7. chown Command
+
+The `chown` command stands for Change Owner.
+
+It is used to change the ownership of files and directories in Linux.
+
+Linux associates files and directories with an owner and a group.
+
+### Syntax
+
+```bash
+chown owner filename
+```
+
+### Examples
+
+**Change file owner:**
+
+```bash
+sudo chown ubuntu file.txt
+```
+
+Changes the ownership of file.txt to the ubuntu user.
+
+**Change owner and group:**
+
+```bash
+sudo chown ubuntu:developers file.txt
+```
+
+Changes:
+- Owner: ubuntu
+- Group: developers
+
+**Change ownership recursively:**
+
+```bash
+sudo chown -R ubuntu:developers /var/www/
+```
+
+The `-R` option applies the ownership change to the directory and its contents.
+
+**Check file ownership:**
+
+```bash
+ls -l
+```
+
+Example output:
+
+```text
+-rw-r--r-- 1 ubuntu developers 1024 server.log
+```
+
+Here:
+- ubuntu represents the owner.
+- developers represents the group.
+- server.log represents the filename.
+
+### Practical Application in Cloud Computing
+
+The `chown` command is useful for:
+
+- Managing application file ownership.
+- Configuring web server directories.
+- Managing Linux server users and groups.
+- Ensuring applications have appropriate file access.
+- Maintaining server security.
+
+---
+
+# Part 3: Important Command Differences
+
+## grep vs find
+
+| grep | find |
+|---|---|
+| Searches inside files | Locates files and directories |
+| Searches for text and patterns | Searches by filename and attributes |
+| Useful for log analysis | Useful for file management |
+
+## chmod vs chown
+
+| chmod | chown |
+|---|---|
+| Changes file permissions | Changes file ownership |
+| Controls read, write and execute access | Controls owner and group |
+| Example: chmod 755 file.txt | Example: chown ubuntu file.txt |
+
+---
+
+# Part 4: Learning Outcomes
+
+Through this session, I covered the following concepts:
+
+### Computer Networking
+- TCP and its responsibilities.
+- TCP Three-Way Handshake.
+- TCP vs UDP.
+- Four layers of the TCP/IP model.
+- Public IP vs Private IP.
+- Private IPv4 address ranges.
+- Basic application of IP addressing in AWS.
+
+### Linux System Administration
+- Searching text using `grep`.
+- Locating files using `find`.
+- Managing file permissions using `chmod`.
+- Understanding numerical Linux permissions.
+- Managing file ownership using `chown`.
+- Understanding the difference between permissions and ownership.
+
+### Cloud Engineering Relevance
+
+These concepts contribute to the foundational knowledge required for:
+
+- AWS EC2 administration.
+- Linux server management.
+- Cloud networking.
+- Network troubleshooting.
+- Server log analysis.
+- Linux access and permission management.
+
+**Learning Focus:** Building a strong foundation in computer networking and Linux system administration to prepare for practical cloud engineering tasks.
