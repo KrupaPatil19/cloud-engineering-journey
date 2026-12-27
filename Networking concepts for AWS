@@ -1,45 +1,86 @@
-# Computer Networking
+# Computer Networking Fundamentals
 
-## 1. Computer Networking (CN)
+## 1. Introduction to Computer Networking
 
-Computer Networking refers to connecting two or more computing devices to communicate, exchange data and share resources.
+Computer Networking (CN) refers to the process of connecting two or more computing devices to enable communication, data exchange, and resource sharing.
 
-Networking is an essential part of cloud computing because cloud servers, applications and users communicate through networks.
+A computer network allows devices such as computers, servers, routers, and smartphones to communicate with each other.
+
+### Importance of Networking in Cloud Computing
+
+Networking is one of the fundamental components of cloud computing because:
+
+- Cloud servers communicate with users through networks.
+- Applications exchange data between clients and servers.
+- Networks enable access to cloud-based resources.
+- IP addresses and ports help identify and establish communication.
+- Routing allows data to travel between different networks.
+- Network security controls access to cloud infrastructure.
+
+---
 
 ## 2. Types of Computer Networks
 
-### LAN – Local Area Network
-- Connects devices within a small geographical area.
-- Commonly used in homes, offices and educational institutions.
-- Example: Computers connected in a college laboratory.
+Networks are commonly classified according to their geographical coverage.
 
-### MAN – Metropolitan Area Network
-- Connects multiple LANs across a city or metropolitan area.
-- Covers a larger area than LAN but smaller than WAN.
-- Example: Connecting multiple bank branches across Mumbai.
+### 2.1 LAN – Local Area Network
 
-### WAN – Wide Area Network
-- Connects networks across large geographical distances.
-- Can span countries and continents.
-- Example: The Internet.
+A Local Area Network connects devices within a limited geographical area.
 
-### Comparison
+**Characteristics:**
+- Covers a small geographical area.
+- Commonly used in homes, offices, schools, and laboratories.
+- Usually provides high-speed communication.
+- Can be managed by an individual or an organization.
+
+**Example:** Computers connected within a college computer laboratory.
+
+### 2.2 MAN – Metropolitan Area Network
+
+A Metropolitan Area Network connects multiple LANs across a city or metropolitan region.
+
+**Characteristics:**
+- Covers a larger area than LAN.
+- Connects networks across different buildings or locations.
+- Often used by large organizations and institutions.
+
+**Example:** Connecting multiple bank branches across Mumbai.
+
+### 2.3 WAN – Wide Area Network
+
+A Wide Area Network connects computers and networks across large geographical distances.
+
+**Characteristics:**
+- Covers countries and continents.
+- Connects multiple LANs and MANs.
+- Uses different communication technologies.
+- Supports long-distance data transmission.
+
+**Example:** The Internet is the most common example of a WAN.
+
+### 2.4 Comparison of LAN, MAN and WAN
 
 | Feature | LAN | MAN | WAN |
 |---|---|---|---|
 | Full Form | Local Area Network | Metropolitan Area Network | Wide Area Network |
 | Coverage | Small area | City | Large geographical area |
-| Example | Home/Office | City network | Internet |
+| Speed | Generally high | Varies | Varies |
+| Ownership | Usually private | Private or shared | Multiple providers |
+| Example | Home network | City-wide network | Internet |
+
+---
 
 ## 3. OSI Model
 
 OSI stands for **Open Systems Interconnection**.
 
-It is a conceptual framework consisting of seven layers that explains how data is transmitted and received between devices over a network.
+The OSI model is a conceptual framework that explains how data travels between devices over a network.
 
-### Seven Layers of the OSI Model
+It divides network communication into seven different layers. Each layer performs a specific function and works with the layers above and below it.
 
-| Layer | Name | Function |
+### 3.1 Seven Layers of the OSI Model
+
+| Layer Number | Layer Name | Primary Function |
 |---|---|---|
 | 7 | Application | Provides network services to applications |
 | 6 | Presentation | Data formatting, encryption and compression |
@@ -49,61 +90,140 @@ It is a conceptual framework consisting of seven layers that explains how data i
 | 2 | Data Link | Frame transmission and MAC addressing |
 | 1 | Physical | Transmission of raw bits |
 
-### Layer-wise Understanding
+### 3.2 Detailed Explanation of Each Layer
 
-**Layer 7 – Application**
-- Interface between applications and network services.
-- Examples: HTTP, HTTPS and DNS.
+#### Layer 7 – Application Layer
 
-**Layer 6 – Presentation**
-- Handles data formatting and translation.
-- Responsible for encryption and compression.
+The Application Layer provides network services to applications used by end users.
 
-**Layer 5 – Session**
-- Establishes, maintains and terminates communication sessions.
+**Functions:**
+- Provides an interface for network communication.
+- Supports services such as web browsing and email.
+- Enables applications to access network resources.
 
-**Layer 4 – Transport**
-- Provides end-to-end communication.
-- Handles segmentation and reliability.
-- Protocols: TCP and UDP.
-- Uses port numbers.
+**Examples of protocols:**
+- HTTP
+- HTTPS
+- DNS
+- FTP
+- SMTP
 
-**Layer 3 – Network**
-- Handles logical addressing and routing.
+#### Layer 6 – Presentation Layer
+
+The Presentation Layer handles how data is represented and formatted before transmission.
+
+**Functions:**
+- Data translation and formatting.
+- Data encryption and decryption.
+- Data compression and decompression.
+
+**Example:** Encryption helps protect information exchanged between a browser and a web server.
+
+#### Layer 5 – Session Layer
+
+The Session Layer manages communication sessions between applications.
+
+**Functions:**
+- Establishes communication sessions.
+- Maintains active sessions.
+- Terminates sessions when communication is complete.
+- Helps coordinate data exchange.
+
+#### Layer 4 – Transport Layer
+
+The Transport Layer provides end-to-end communication between devices.
+
+**Functions:**
+- Segments data into smaller units.
+- Handles reliable or connectionless delivery.
+- Performs flow control and error recovery where supported.
+- Uses port numbers to identify application processes.
+
+**Important protocols:**
+
+**TCP (Transmission Control Protocol)**
+- Connection-oriented protocol.
+- Provides reliable data delivery.
+- Uses acknowledgements and retransmissions.
+- Ensures data arrives in the correct order.
+
+**UDP (User Datagram Protocol)**
+- Connectionless protocol.
+- Does not guarantee delivery or ordering.
+- Has lower communication overhead.
+- Commonly used in real-time applications.
+
+#### Layer 3 – Network Layer
+
+The Network Layer is responsible for logical addressing and routing data between different networks.
+
+**Functions:**
 - Uses IP addresses.
-- Routers operate primarily at this layer.
+- Determines suitable paths for data transmission.
+- Routes packets between networks.
+- Supports communication across different networks.
 
-**Layer 2 – Data Link**
-- Handles communication within a local network.
-- Uses MAC addresses.
-- Transfers data in frames.
-- Switches primarily operate at this layer.
+**Example:** Routers primarily operate at this layer.
 
-**Layer 1 – Physical**
-- Transmits raw bits through physical media.
-- Includes network cables, connectors and wireless signals.
+**Important protocol:** IP (Internet Protocol).
 
-### OSI Layer Mnemonic
+#### Layer 2 – Data Link Layer
+
+The Data Link Layer manages communication between devices within the same local network.
+
+**Functions:**
+- Organizes data into frames.
+- Uses MAC addresses for local network communication.
+- Performs error detection.
+- Controls access to the transmission medium.
+
+**Example:** Network switches primarily operate at this layer.
+
+#### Layer 1 – Physical Layer
+
+The Physical Layer is responsible for transmitting raw binary data through physical or wireless communication media.
+
+**Functions:**
+- Transmits bits (0s and 1s).
+- Defines electrical, optical, and radio signal characteristics.
+- Handles physical connections and transmission media.
+
+**Examples:**
+- Ethernet cables.
+- Fiber-optic cables.
+- Network connectors.
+- Wireless radio signals.
+
+### 3.3 OSI Layer Mnemonic
+
+A useful mnemonic for remembering the seven layers is:
 
 **All People Seem To Need Data Processing**
 
-Application → Presentation → Session → Transport → Network → Data Link → Physical.
+| Layer | Name |
+|---|---|
+| 7 | Application |
+| 6 | Presentation |
+| 5 | Session |
+| 4 | Transport |
+| 3 | Network |
+| 2 | Data Link |
+| 1 | Physical |
 
-## 4. Relevance to Cloud Computing
+---
 
-Understanding networking and the OSI model helps in:
-- Understanding communication between cloud servers and clients.
-- Configuring IP addresses and network ports.
-- Understanding AWS VPC and subnet architecture.
-- Troubleshooting network connectivity.
-- Understanding routing and load balancing.
+## 4. Data Units at Different OSI Layers
 
-## 5. Key Takeaways
+During network communication, data is represented differently at different layers.
 
-- Computer networking enables communication between connected devices.
-- LAN, MAN and WAN are classified according to geographical coverage.
-- The OSI model contains seven layers.
-- TCP and UDP operate at the Transport layer.
-- IP addressing and routing are handled by the Network layer.
-- MAC addressing is associated with the Data Link layer.
+| OSI Layer | Data Unit |
+|---|---|
+| Application | Data |
+| Presentation | Data |
+| Session | Data |
+| Transport | Segment (TCP) / Datagram (UDP) |
+| Network | Packet |
+| Data Link | Frame |
+| Physical | Bits |
 
+This process is called **encapsulation** when data moves from higher layers to lower layers before transmission
